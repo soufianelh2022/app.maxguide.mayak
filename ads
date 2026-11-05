@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
   "testMode": true,
-  "enabled": true,
   "adUnits": {
     "banner": "demo-banner-yandex",
     "native": "demo-native-content-yandex",
@@ -9,12 +8,13 @@
     "rewarded": "demo-rewarded-yandex",
     "appOpen": "demo-appopenad-yandex"
   },
+  "enabled": true,
   "appOpen": {
     "enabled": true,
     "coldStart": true,
     "warmStart": true,
     "minBackgroundSeconds": 1,
-    "cooldownSeconds": 20,
+    "cooldownSeconds": 10,
     "maxWaitMs": 4000
   },
   "onboardingInterstitial": {
@@ -23,10 +23,10 @@
   },
   "interstitial": {
     "enabled": true,
-    "everyNavigationClicks": 3,
-    "cooldownSeconds": 20,
+    "everyNavigationClicks": 2,
+    "cooldownSeconds": 15,
     "minSessionSeconds": 5,
-    "afterReadArticles": 0,
+    "afterReadArticles": 1,
     "minReadSeconds": 20
   },
   "banner": {
