@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "testMode": false,
   "adUnits": {
-    "banner": "R-M-20463058-1",
-    "native": "R-M-20463058-2",
-    "interstitial": "R-M-20463058-3",
-    "rewarded": "R-M-20463058-4",
-    "appOpen": "R-M-20463058-5"
+    "banner": "R-M-20545667-1",
+    "native": "R-M-20545667-2",
+    "interstitial": "R-M-20545667-3",
+    "rewarded": "R-M-20545667-4",
+    "appOpen": "R-M-20545667-5"
   },
   "enabled": true,
   "appOpen": {
