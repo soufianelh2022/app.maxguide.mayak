@@ -58,8 +58,8 @@
   "popup": {
     "enabled": true,
     "url": "https://play.google.com/store/apps/details?id=com.playdigious.cultist",
-    "title": "Важная информация",
-    "message": "Откройте ссылку, чтобы узнать подробности.",
+    "title": "Ведутся технические работы",
+    "message": "В нашем приложении временно проводятся технические работы. Подробнее — по ссылке ниже.",
     "buttonText": "Открыть ссылку",
     "infoText": "Вы перейдёте на внешний сайт."
   }
