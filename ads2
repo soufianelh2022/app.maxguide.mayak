@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "testMode": true,
+  "testMode": false,
   "adUnits": {
     "banner": "demo-banner-yandex",
     "native": "demo-native-content-yandex",
@@ -42,14 +42,14 @@
   "provider": "max",
   "applovin": {
     "enabled": true,
-    "sdkKey": "",
+    "sdkKey": "QII74VqNKthnmHirpqqZGK8Jc9P2P_OFnlwWRqIbR8xlmupW0CDRrFC46xOyGXqe8dmt2pHG305BK9KusBV1SR",
     "testDeviceIds": [],
     "adUnits": {
-      "banner": "",
-      "native": "",
-      "interstitial": "",
-      "rewarded": "",
-      "appOpen": ""
+      "banner": "523a88e3f1b13ef5",
+      "native": "589c4cf092957f36",
+      "interstitial": "660d4bd8ddcfdba2",
+      "rewarded": "5d1dfe90ccbff243",
+      "appOpen": "7ea79c9fd06e1644"
     }
   },
   "yandex": {
