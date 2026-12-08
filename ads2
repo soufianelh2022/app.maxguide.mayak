@@ -2,11 +2,11 @@
   "schemaVersion": 2,
   "testMode": true,
   "adUnits": {
-    "banner": "R-M-20617237-1",
-    "native": "R-M-20617237-2",
-    "interstitial": "R-M-20617237-3",
-    "rewarded": "R-M-20617237-4",
-    "appOpen": "R-M-20617237-5"
+    "banner": "demo-banner-yandex",
+    "native": "demo-native-app-yandex",
+    "interstitial": "demo-interstitial-yandex",
+    "rewarded": "demo-rewarded-yandex",
+    "appOpen": "demo-appopenad-yandex"
   },
   "enabled": true,
   "appOpen": {
