@@ -39,7 +39,7 @@
   "rewarded": {
     "enabled": true
   },
-  "provider": "max",
+  "provider": "yandex",
   "applovin": {
     "enabled": false,
     "sdkKey": "QII74VqNKthnmHirpqqZGK8Jc9P2P_OFnlwWRqIbR8xlmupW0CDRrFC46xOyGXqe8dmt2pHG305BK9KusBV1SR",
