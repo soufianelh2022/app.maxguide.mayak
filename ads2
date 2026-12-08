@@ -2,11 +2,11 @@
   "schemaVersion": 2,
   "testMode": false,
   "adUnits": {
-    "banner": "demo-banner-yandex",
-    "native": "demo-native-content-yandex",
-    "interstitial": "demo-interstitial-yandex",
-    "rewarded": "demo-rewarded-yandex",
-    "appOpen": "demo-appopenad-yandex"
+    "banner": "R-M-20617237-1",
+    "native": "R-M-20617237-2",
+    "interstitial": "R-M-20617237-3",
+    "rewarded": "R-M-20617237-4",
+    "appOpen": "R-M-20617237-5"
   },
   "enabled": true,
   "appOpen": {
@@ -41,7 +41,7 @@
   },
   "provider": "max",
   "applovin": {
-    "enabled": true,
+    "enabled": false,
     "sdkKey": "QII74VqNKthnmHirpqqZGK8Jc9P2P_OFnlwWRqIbR8xlmupW0CDRrFC46xOyGXqe8dmt2pHG305BK9KusBV1SR",
     "testDeviceIds": ["e73870ce-739d-462c-a998-9068d5c88c6b"],
     "adUnits": {
@@ -53,7 +53,7 @@
     }
   },
   "yandex": {
-    "enabled": false
+    "enabled": true
   },
   "popup": {
     "enabled": false,
