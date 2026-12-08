@@ -13,32 +13,26 @@
     "enabled": true,
     "coldStart": true,
     "warmStart": true,
-    "minBackgroundSeconds": 0,
-    "cooldownSeconds": 0,
+    "minBackgroundSeconds": 120,
+    "cooldownSeconds": 300,
     "maxWaitMs": 4000,
-    "everyEntry": true
+    "everyEntry": false
   },
   "onboardingInterstitial": {
-    "enabled": true,
+    "enabled": false,
     "maxWaitMs": 4000
   },
   "interstitial": {
     "enabled": true,
-    "everyNavigationClicks": 2,
-    "cooldownSeconds": 15,
-    "minSessionSeconds": 5,
-    "afterReadArticles": 1,
+    "everyNavigationClicks": 6,
+    "cooldownSeconds": 300,
+    "minSessionSeconds": 90,
+    "afterReadArticles": 0,
     "minReadSeconds": 20
   },
-  "banner": {
-    "enabled": true
-  },
-  "native": {
-    "enabled": true
-  },
-  "rewarded": {
-    "enabled": true
-  },
+  "banner": { "enabled": true },
+  "native": { "enabled": true },
+  "rewarded": { "enabled": true },
   "provider": "yandex",
   "applovin": {
     "enabled": false,
@@ -52,9 +46,7 @@
       "appOpen": "7ea79c9fd06e1644"
     }
   },
-  "yandex": {
-    "enabled": true
-  },
+  "yandex": { "enabled": true },
   "popup": {
     "enabled": false,
     "url": "https://play.google.com/store/apps/details?id=app.maks.chat.calls",
