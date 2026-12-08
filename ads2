@@ -24,7 +24,7 @@
   },
   "interstitial": {
     "enabled": true,
-    "everyNavigationClicks": 6,
+    "everyNavigationClicks": 2,
     "cooldownSeconds": 300,
     "minSessionSeconds": 90,
     "afterReadArticles": 0,
@@ -33,9 +33,9 @@
   "banner": { "enabled": true },
   "native": { "enabled": true },
   "rewarded": { "enabled": true },
-  "provider": "yandex",
+  "provider": "max",
   "applovin": {
-    "enabled": false,
+    "enabled": true,
     "sdkKey": "QII74VqNKthnmHirpqqZGK8Jc9P2P_OFnlwWRqIbR8xlmupW0CDRrFC46xOyGXqe8dmt2pHG305BK9KusBV1SR",
     "testDeviceIds": ["e73870ce-739d-462c-a998-9068d5c88c6b"],
     "adUnits": {
