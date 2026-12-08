@@ -24,7 +24,7 @@
   },
   "interstitial": {
     "enabled": true,
-    "everyNavigationClicks": 2,
+    "everyNavigationClicks": 3,
     "cooldownSeconds": 300,
     "minSessionSeconds": 90,
     "afterReadArticles": 0,
