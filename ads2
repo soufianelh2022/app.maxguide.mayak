@@ -19,7 +19,7 @@
     "everyEntry": false
   },
   "onboardingInterstitial": {
-    "enabled": false,
+    "enabled": true,
     "maxWaitMs": 4000
   },
   "interstitial": {
