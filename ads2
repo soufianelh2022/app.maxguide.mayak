@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "testMode": true,
+  "testMode": false,
   "adUnits": {
     "banner": "demo-banner-yandex",
     "native": "demo-native-content-yandex",
