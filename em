@@ -8,7 +8,7 @@
     "rewarded": "R-M-20617237-4",
     "appOpen": "R-M-20617237-5"
   },
-  "enabled": true,
+  "enabled": false,
   "appOpen": {
     "enabled": true,
     "coldStart": true,
@@ -19,11 +19,11 @@
     "everyEntry": false
   },
   "onboardingInterstitial": {
-    "enabled": true,
+    "enabled": false,
     "maxWaitMs": 4000
   },
   "interstitial": {
-    "enabled": true,
+    "enabled": false,
     "everyNavigationClicks": 3,
     "cooldownSeconds": 300,
     "minSessionSeconds": 90,
@@ -37,7 +37,7 @@
     "enabled": true
   },
   "rewarded": {
-    "enabled": true
+    "enabled": false
   },
   "provider": "yandex",
   "applovin": {
