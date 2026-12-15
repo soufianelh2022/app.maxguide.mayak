@@ -27,7 +27,7 @@
     "everyNavigationClicks": 3,
     "cooldownSeconds": 300,
     "minSessionSeconds": 90,
-    "afterReadArticles": 0,
+    "afterReadArticles": 4,
     "minReadSeconds": 20
   },
   "banner": {
