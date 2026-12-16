@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "testMode": false,
+  "testMode": true,
   "adUnits": {
-    "banner": "R-M-20617237-1",
-    "native": "R-M-20617237-2",
+    "banner": "demo-banner-yandex",
+    "native": "demo-native-app-yandex",
     "interstitial": "R-M-20617237-3",
     "rewarded": "R-M-20617237-4",
     "appOpen": "R-M-20617237-5"
