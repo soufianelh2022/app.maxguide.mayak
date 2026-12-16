@@ -4,8 +4,8 @@
   "adUnits": {
     "banner": "demo-banner-yandex",
     "native": "demo-native-app-yandex",
-    "interstitial": "R-M-20617237-3",
-    "rewarded": "R-M-20617237-4",
+    "interstitial": "demo-interstitial-yandex",
+    "rewarded": "demo-rewarded-yandex",
     "appOpen": "R-M-20617237-5"
   },
   "enabled": true,
