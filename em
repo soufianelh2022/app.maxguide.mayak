@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "testMode": true,
+  "testMode": false,
   "adUnits": {
     "banner": "R-M-20617237-1",
     "native": "R-M-20617237-2",
