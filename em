@@ -15,7 +15,7 @@
     "warmStart": true,
     "minBackgroundSeconds": 120,
     "cooldownSeconds": 300,
-    "maxWaitMs": 4000,
+    "maxWaitMs": 5000,
     "everyEntry": false
   },
   "onboardingInterstitial": {
